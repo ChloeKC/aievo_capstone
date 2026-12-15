@@ -13,7 +13,7 @@
 | Smallest model that passes | 13 numbers at 8 bits = 13 bytes |
 | Language model (llama3.2:1b, about 1.3 GB): its 3 answers | 5.33, 4.17, 3.33 |
 | Language model: biggest error / spread of its answers | 7.66 / 2 |
-| Time per answer: language model / your model | about 9.14 s / 2.4 µs |
+| Time per answer: language model / your model | about 9.14 s / 4.2 µs |
 
 ## Table 2 · Checks
 
